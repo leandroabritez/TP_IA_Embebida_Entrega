@@ -1,5 +1,9 @@
 # TP IA Embebida - CIFAR-100
 
+**Alumno:** Leandro A Britez
+
+**Carrera:** CEIA
+
 **Entrega parcial - Nivel Oro**
 
 El objetivo del trabajo es reducir un modelo de clasificación de CIFAR-100 para que pueda ejecutarse en un ESP32-S3, respetando las restricciones de memoria, cantidad de operaciones y precisión definidas por la cátedra.
